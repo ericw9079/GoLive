@@ -4,11 +4,11 @@
   "description": "Reliable discord notifications when a streamer goes live on twitch",
   "main": "bot.js",
   "dependencies": {
-    "@ericw9079/database": "^1.0.2",
+    "@ericw9079/database": "^1.0.3",
     "@ericw9079/logger": "^3.0.5",
-    "@ericw9079/twitch-api": "^1.0.9",
+    "@ericw9079/twitch-api": "^1.0.10",
     "discord-api-types": "^0.37.120",
-    "discord.js": "^14.27.0",
+    "discord.js": "^14.28.1",
     "dotenv": "^16.6.1",
     "luxon": "^3.7.2"
   },
